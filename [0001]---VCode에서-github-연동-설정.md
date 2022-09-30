@@ -1,0 +1,29 @@
+# VScode에서 Github 연동
+
+이 문서에서는 VScode에서 Github 저장소에 연결 후 코드를 업로드하는(`push`라고 함) 과정을 설명합니다.
+
+## 1. Github 계정 만들기
+
+Github 계정이 있으면 section 2로 이동합니다.
+
+## 2. Github에 저장소 생성
+
+> 여기서는 Vscode에서 연결하기 위한 **새로운 저장소**를 만듭니다.
+> 이미 존재하는 Github저장소를 내 PC에 내려받은 후 작업을 할 수도 있습니다(다른 문서에서 설명함)
+
+테스트에 사용할 저장소를 생성합니다.
+github
+
+## 3. VScode 에서 연결
+
+> section 3에서는 Git SCM과 VScode가 설치되었다고 가정합니다.
+
+> Git SCM 을 설치하지 않았다면 [https://git-scm.com/](https://git-scm.com/)에서 설치함.
+
+> VScode가 설치되지 않았다면 [https://code.visualstudio.com/Download](https://code.visualstudio.com/Download)에서 다운로드한 후 설치함.
+
+## 3.1. origin 등록
+
+## 3.2. commit
+
+## 3.3. push

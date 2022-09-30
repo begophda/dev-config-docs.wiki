@@ -12,7 +12,10 @@ Github 계정이 있으면 section 2로 이동합니다.
 > 이미 존재하는 Github저장소를 내 PC에 내려받은 후 작업을 할 수도 있습니다(다른 문서에서 설명함)
 
 테스트에 사용할 저장소를 생성합니다.
-github
+
+Github 오른쪽 상단에서 팝업창을 열어서 `New Repository`를 클릭합니다.
+
+<img width="500" alt="pic001" src="https://user-images.githubusercontent.com/114559160/193184756-03e7471a-488e-4e46-bff3-670f09b4e69e.png">
 
 ## 3. VScode 에서 연결
 

@@ -18,11 +18,31 @@ Github 오른쪽 상단에서 팝업창을 열어서 `New Repository`를 클릭�
 <img width="500" alt="pic001" src="https://user-images.githubusercontent.com/114559160/193184756-03e7471a-488e-4e46-bff3-670f09b4e69e.png">
 
 pic002
+
 <img width="500" alt="pic002" src="https://user-images.githubusercontent.com/114559160/193185341-384a04a7-b02f-4ce8-bede-13f95d067e92.png">
 
 
 pic003
+
 <img width="600" alt="pic003" src="https://user-images.githubusercontent.com/114559160/193186892-bfef593a-0971-4223-b97d-eb93b89c3cee.png">
+
+pic004
+<img width="380" alt="pic004" src="https://user-images.githubusercontent.com/114559160/193190082-84aba0b6-6612-4b40-87ee-726282dc8302.png">
+
+
+pic005
+
+<img width="380" alt="pic005" src="https://user-images.githubusercontent.com/114559160/193190889-8560ef80-db46-45b4-a948-0a9b7c394805.png">
+
+
+pic006
+
+<img width="750" alt="pic006" src="https://user-images.githubusercontent.com/114559160/193192007-6bf1fc76-dde9-4e38-affa-1a05c6dab40a.png">
+
+
+pic007
+
+<img width="750" alt="pic007" src="https://user-images.githubusercontent.com/114559160/193192362-dda0aa12-a4e7-4b20-9507-ce96a9540dc0.png">
 
 
 ## 3. VScode 에서 연결

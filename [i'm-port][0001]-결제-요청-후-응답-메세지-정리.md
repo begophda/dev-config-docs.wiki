@@ -43,13 +43,10 @@ pg_provider: "danal_tpay"
 pg_tid: "202210211507470932374400"
 pg_type: "payment"
 receipt_url: "https://www.danalpay.com/receipt/creditcard/view.aspx?dataType=receipt&cpid=9810030929&data=PNHNG2anHvgIECQKN0SnWzgV%2BXNndCMuYZIQyef72N7R8lanPWQKidCdoZO0eZVz"
-status
-: 
-"paid"
-success
-: 
-true
+status: "paid"
+success: true
 ```
+
 ## 1.1. 취소버튼
 
 ```
